@@ -1,0 +1,17 @@
+../Core/Src/mng/can_mng.c:200:13:callback_timer	24	static
+../Core/Src/mng/can_mng.c:209:13:mbox_rx_proc	72	static
+../Core/Src/mng/can_mng.c:249:13:recv_func	24	static
+../Core/Src/mng/can_mng.c:271:13:send_func	48	static,ignoring_inline_asm
+../Core/Src/mng/can_mng.c:305:13:sts_update	24	static
+../Core/Src/mng/can_mng.c:338:13:periodic_func	16	static
+../Core/Src/mng/can_mng.c:364:13:active_func	32	static
+../Core/Src/mng/can_mng.c:407:13:inactive_func	24	static
+../Core/Src/mng/can_mng.c:434:13:sleep_func	24	static
+../Core/Src/mng/can_mng.c:488:13:CanMngTask	48	static
+../Core/Src/mng/can_mng.c:516:6:can_mng_init	24	static
+../Core/Src/mng/can_mng.c:552:6:can_mng_active	16	static
+../Core/Src/mng/can_mng.c:561:6:can_mng_inactive	16	static
+../Core/Src/mng/can_mng.c:571:6:can_mng_sleep	32	static
+../Core/Src/mng/can_mng.c:598:8:can_mng_get_recv_data	24	static
+../Core/Src/mng/can_mng.c:615:8:can_mng_get_send_data	24	static
+../Core/Src/mng/can_mng.c:631:6:can_mng_reg_recv_callback	24	static
