@@ -1,0 +1,9 @@
+../Core/Src/main.c:108:5:main	4
+../Core/Src/main.c:190:6:SystemClock_Config	4
+../Core/Src/main.c:245:13:MX_SPI1_Init	2
+../Core/Src/main.c:283:13:MX_SPI2_Init	2
+../Core/Src/main.c:321:13:MX_SPI3_Init	2
+../Core/Src/main.c:359:13:MX_TIM1_Init	4
+../Core/Src/main.c:405:13:MX_UART4_Init	2
+../Core/Src/main.c:438:13:MX_GPIO_Init	1
+../Core/Src/main.c:487:6:Error_Handler	1

@@ -1,0 +1,9 @@
+../Core/Src/peri/can.c:16:6:can_open	16	static
+../Core/Src/peri/can.c:22:6:can_set_mailbox	16	static
+../Core/Src/peri/can.c:29:6:can_start	16	static
+../Core/Src/peri/can.c:35:6:can_stop	16	static
+../Core/Src/peri/can.c:41:6:can_sleep	16	static
+../Core/Src/peri/can.c:47:6:can_send	24	static
+../Core/Src/peri/can.c:53:6:can_rx_check	16	static
+../Core/Src/peri/can.c:59:6:can_recv	24	static
+../Core/Src/peri/can.c:65:6:can_get_status	16	static
