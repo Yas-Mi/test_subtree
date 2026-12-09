@@ -1,4 +1,0 @@
-../Core/Src/app/standby_app.c:39:6:user_btn_callback	2
-../Core/Src/app/standby_app.c:51:13:go_standby	2
-../Core/Src/app/standby_app.c:93:6:StandbyTask	4
-../Core/Src/app/standby_app.c:119:6:standby_app_init	1

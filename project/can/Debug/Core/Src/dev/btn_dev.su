@@ -1,5 +1,0 @@
-../Core/Src/dev/btn_dev.c:65:13:callback_timer	24	static
-../Core/Src/dev/btn_dev.c:74:13:btn_dev_check	32	static
-../Core/Src/dev/btn_dev.c:157:6:BtnTask	48	static
-../Core/Src/dev/btn_dev.c:184:6:btn_dev_init	32	static
-../Core/Src/dev/btn_dev.c:218:10:BTN_dev_reg_callback	24	static

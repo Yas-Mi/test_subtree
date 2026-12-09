@@ -1,8 +1,0 @@
-../Core/Src/peri/usart.c:85:6:usart_common_handler	32	static
-../Core/Src/peri/usart.c:159:6:UART4_IRQHandler	8	static
-../Core/Src/peri/usart.c:180:13:usart_config	24	static
-../Core/Src/peri/usart.c:224:6:usart_init	16	static
-../Core/Src/peri/usart.c:244:6:usart_open	32	static
-../Core/Src/peri/usart.c:284:6:usart_close	16	static
-../Core/Src/peri/usart.c:290:5:usart_send	40	static,ignoring_inline_asm
-../Core/Src/peri/usart.c:349:5:usart_recv	40	static,ignoring_inline_asm
